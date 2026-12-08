@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="art/beacon-banner-dark.png">
+  <img alt="beacon" src="art/beacon-banner-light.png">
+</picture>
+
 [![Latest Stable Version](https://poser.pugx.org/myerscode/beacon/v/stable)](https://packagist.org/packages/myerscode/beacon)
 [![Total Downloads](https://poser.pugx.org/myerscode/beacon/downloads)](https://packagist.org/packages/myerscode/beacon)
 [![PHP Version Require](http://poser.pugx.org/myerscode/beacon/require/php)](https://packagist.org/packages/myerscode/beacon)
