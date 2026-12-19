@@ -10,8 +10,6 @@
 [![Tests](https://github.com/myerscode/beacon/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/myerscode/beacon/actions/workflows/tests.yml)
 [![codecov](https://codecov.io/gh/myerscode/beacon/graph/badge.svg)](https://codecov.io/gh/myerscode/beacon)
 
-# Beacon
-
 A fluent PHP wrapper around [Symfony Panther](https://github.com/symfony/panther) for web page content retrieval and site analysis. Renders JavaScript-heavy pages (SPAs, React, Vue, etc.) and provides an easy API for source code, screenshots, PDFs, meta tags, link extraction, Lighthouse audits, and concurrent site crawling.
 
 ## Requirements
